@@ -1,25 +1,38 @@
-import logo from './logo.svg';
-import './App.css';
+import { Routes, Route } from 'react-router-dom'
+import Navbar from './components/Navbar'
+import Hero from './components/Hero'
+import About from './components/About'
+import Services from './components/Services'
+import VideoGallery from './components/VideoGallery'
+import AnnoncesCarousel from './components/AnnoncesCarousel'
+import Motivation from './components/Motivation'
+import MentalGame from './components/MentalGame'
+import Footer from './components/footer'
+import Formations from './components/foormation'
+import  Contact  from './components/Contact'
 
-function App() {
+const App = () => {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="min-h-screen bg-white">
+      <Navbar />
+      <Routes>
+        <Route path="/" element={
+          <>
+            <Hero />
+            <About />
+            <Services />
+            <Formations/>
+            <VideoGallery />
+            <AnnoncesCarousel/>
+            <Motivation />
+            <MentalGame />
+            <Contact/>
+          </>
+        } />
+      </Routes>
+      <Footer />
     </div>
-  );
+  )
 }
 
-export default App;
+export default App
