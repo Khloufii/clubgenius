@@ -19,7 +19,7 @@ const Footer = () => {
   ]
 
   return (
-    <footer className="bg-gradient-to-br from-primary to-dark text-white pt-16 pb-8">
+    <footer className="bg-gradient-to-br from-primary to-primary text-white pt-16 pb-8">
       <div className="container-custom">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
           <motion.div
