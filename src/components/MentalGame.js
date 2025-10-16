@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { useState, useEffect, useRef } from 'react'
 import { Brain, Timer, RotateCcw, Award } from 'lucide-react'
 
-const MentakGame = () => {
+const MentalGame = () => {
   const [gameState, setGameState] = useState('idle') // idle, playing, finished
   const [score, setScore] = useState(0)
   const [timeLeft, setTimeLeft] = useState(30)
@@ -100,7 +100,7 @@ const MentakGame = () => {
   }, [])
 
   return (
-    <section id="jeu-mental" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
+    <section id="game" className="py-20 bg-gradient-to-br from-blue-50 to-purple-50">
       <div className="container-custom">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -263,4 +263,4 @@ const MentakGame = () => {
   )
 }
 
-export default MentakGame
+export default MentalGame
