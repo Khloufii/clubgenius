@@ -115,7 +115,7 @@ export const formations = [
   {
     id: 3,
     title: 'Programme Genius Adult & Adolescence',
-    category: 'Adultes',
+    category: 'Adultes & Adolescence',
     description: 'Programme complet pour adultes souhaitant développer leurs capacités cognitives et maintenir leur agilité mentale.',
     image: 'https://images.unsplash.com/photo-1552581234-26160f608093?w=800&q=80',
     duration: '4 mois',
