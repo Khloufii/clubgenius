@@ -7,6 +7,7 @@ import VideoGallery from './components/VideoGallery'
 import AnnoncesCarousel from './components/AnnoncesCarousel'
 import Motivation from './components/Motivation'
 import MentalGame from './components/MentalGame'
+import CalculMental from './components/CalculMental'
 import Footer from './components/footer'
 import Formations from './components/foormation'
 import  Contact  from './components/Contact'
@@ -26,6 +27,7 @@ const App = () => {
             <AnnoncesCarousel/>
             <Motivation />
             <MentalGame />
+            <CalculMental />
             <Contact/>
           </>
         } />

@@ -125,7 +125,7 @@ const Footer = () => {
 
         <div className="border-t border-white/20 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-white/60 text-sm">
-            <p>&copy; 2024 GENIUS CLUB. Tous droits réservés.</p>
+            <p>&copy; 2025 <a href="https://lowcostoffices.site/" className="hover:text-white transition-colors">lowcostoffices.site</a>. Tous droits réservés.</p>
             <div className="flex gap-6">
               <a href="#" className="hover:text-white transition-colors">Politique de confidentialité</a>
               <a href="#" className="hover:text-white transition-colors">Conditions d'utilisation</a>

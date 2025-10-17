@@ -8,7 +8,7 @@ const About = () => {
   const inView = useInView(ref, { once: true, margin: '-100px' })
 
   const stats = [
-    { icon: Users, value: '500+', label: 'Élèves Formés' },
+    
     { icon: Award, value: '15+', label: 'Années d\'Expérience' },
     { icon: Target, value: '95%', label: 'Taux de Réussite' },
     { icon: TrendingUp, value: '20+', label: 'Programmes Innovants' }

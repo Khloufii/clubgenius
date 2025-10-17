@@ -1,46 +1,136 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="utf-8" />
-    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#000000" />
-    <meta
-      name="description"
-      content="Web site created using create-react-app"
-    />
-    <link rel="apple-touch-icon" href="%PUBLIC_URL%/logo192.png" />
-    <!--
-      manifest.json provides metadata used when your web app is installed on a
-      user's mobile device or desktop. See https://developers.google.com/web/fundamentals/web-app-manifest/
-    -->
-    <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
-    <!--
-      Notice the use of %PUBLIC_URL% in the tags above.
-      It will be replaced with the URL of the `public` folder during the build.
-      Only files inside the `public` folder can be referenced from the HTML.
-
-      Unlike "/favicon.ico" or "favicon.ico", "%PUBLIC_URL%/favicon.ico" will
-      work correctly both with client-side routing and a non-root public URL.
-      Learn how to configure a non-root public URL by running `npm run build`.
-    -->
-    <title>React App</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+    
+    <!-- SEO Meta Tags -->
+    <title>GENIUS CLUB | Mathématiques Mentales, Coaching Éducatif & Neurolearning</title>
+    <meta name="description" content="GENIUS CLUB - Centre éducatif spécialisé en mathématiques mentales appliquées, coaching en performance, concentration et neurolearning. Excellence académique et développement cognitif." />
+    <meta name="keywords" content="mathématiques mentales, coaching éducatif, concentration, performance, neurolearning, apprentissage, coaching scolaire, développement cognitif" />
+    <meta name="author" content="GENIUS CLUB" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+    <meta name="language" content="French" />
+    <meta name="revisit-after" content="7" />
+    <meta name="theme-color" content="#6B3FA0" />
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.geniusclub.ma" />
+    <meta property="og:title" content="GENIUS CLUB | Excellence en Mathématiques Mentales & Coaching Éducatif" />
+    <meta property="og:description" content="Transformez votre potentiel mental avec GENIUS CLUB. Mathématiques mentales, coaching cognitif, concentration et apprentissage neuroscientifique." />
+    <meta property="og:image" content="https://www.geniusclub.ma/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:site_name" content="GENIUS CLUB" />
+    <meta property="og:locale" content="fr_FR" />
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.geniusclub.ma" />
+    <meta property="twitter:title" content="GENIUS CLUB | Excellence en Mathématiques Mentales" />
+    <meta property="twitter:description" content="Centre éducatif spécialisé en mathématiques mentales appliquées et coaching cognitif" />
+    <meta property="twitter:image" content="https://www.geniusclub.ma/twitter-image.jpg" />
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.geniusclub.ma" />
+    
+    <!-- Icons & Favicons -->
+    <link rel="icon" type="image/x-icon" href="%PUBLIC_URL%/images/favicon.ico" />
+    <link rel="icon" type="image/icon" sizes="32x32" href="%PUBLIC_URL%/images/favicon.ico" />
+    <link rel="icon" type="image/icon" sizes="16x16" href="%PUBLIC_URL%/images/favicon.ico" />
+    <link rel="apple-touch-icon" href="%PUBLIC_URL%/images/favicon.ico" />
+    <link rel="manifest" href="%PUBLIC_URL%/site.webmanifest" />
+    <meta name="msapplication-TileColor" content="#6B3FA0" />
+    <meta name="msapplication-TileImage" content="%PUBLIC_URL%/mstile-144x144.png" />
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet" />
+    
+    <!-- Structured Data (Schema.org) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EducationalOrganization",
+      "name": "GENIUS CLUB",
+      "description": "Centre éducatif spécialisé en mathématiques mentales, coaching cognitif et apprentissage innovant",
+      "url": "https://www.geniusclub.ma",
+      "logo": "https://www.geniusclub.ma/logo.png",
+      "image": "https://www.geniusclub.ma/og-image.jpg",
+      "email": "contact@geniusclub.ma",
+      "telephone": "+212-XXX-XXXXXX",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Adresse",
+        "addressLocality": "Casablanca",
+        "addressRegion": "Casablanca-Settat",
+        "postalCode": "20000",
+        "addressCountry": "MA"
+      },
+      "sameAs": [
+        "https://www.facebook.com/geniusclub",
+        "https://www.instagram.com/geniusclub",
+        "https://www.linkedin.com/company/geniusclub"
+      ],
+      "foundingDate": "2024",
+      "founder": {
+        "@type": "Person",
+        "name": "Founder Name"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.8",
+        "ratingCount": "150"
+      },
+      "offers": [
+        {
+          "@type": "Offer",
+          "name": "Mathématiques Mentales Appliquées",
+          "description": "Formation intensive en mathématiques mentales",
+          "priceCurrency": "MAD",
+          "price": "XX"
+        },
+        {
+          "@type": "Offer",
+          "name": "Coaching Éducatif Complet",
+          "description": "Programme complet de coaching scolaire",
+          "priceCurrency": "MAD",
+          "price": "XX"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="google-site-verification" content="votre_code_google_verification" />
+    <meta name="msvalidate.01" content="votre_code_bing_verification" />
+    
+    <!-- Performance & Preloading -->
+    <link rel="dns-prefetch" href="//www.google-analytics.com" />
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Lora:wght@400;500;600&display=swap" as="style" />
+    
+    <!-- Alternate Language Versions -->
+    <link rel="alternate" hrefLang="fr" href="https://www.geniusclub.ma/fr" />
+    <link rel="alternate" hrefLang="ar" href="https://www.geniusclub.ma/ar" />
+    <link rel="alternate" hrefLang="en" href="https://www.geniusclub.ma/en" />
+    <link rel="alternate" hrefLang="x-default" href="https://www.geniusclub.ma" />
   </head>
   <body>
-    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <noscript>
+      <p>Vous devez activer JavaScript pour utiliser cette application. / You need to enable JavaScript to run this app.</p>
+    </noscript>
+    
     <div id="root"></div>
-    <!--
-      This HTML file is a template.
-      If you open it directly in the browser, you will see an empty page.
-
-      You can add webfonts, meta tags, or analytics to this file.
-      The build step will place the bundled scripts into the <body> tag.
-
-      To begin the development, run `npm start` or `yarn start`.
-      To create a production bundle, use `npm run build` or `yarn build`.
-    -->
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXXXXX');
+    </script>
   </body>
 </html>

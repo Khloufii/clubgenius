@@ -114,7 +114,7 @@ export const formations = [
   },
   {
     id: 3,
-    title: 'Programme Genius Adult',
+    title: 'Programme Genius Adult & Adolescence',
     category: 'Adultes',
     description: 'Programme complet pour adultes souhaitant développer leurs capacités cognitives et maintenir leur agilité mentale.',
     image: 'https://images.unsplash.com/photo-1552581234-26160f608093?w=800&q=80',
@@ -159,7 +159,7 @@ export const formations = [
   },
   {
     id: 6,
-    title: 'Préparation Concours',
+    title: 'Préparation Concours & Entretien',
     category: 'Examens',
     description: 'Programme intensif de préparation aux concours et examens avec méthodologie éprouvée et suivi personnalisé.',
     image: 'https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&q=80',
